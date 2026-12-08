@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA | فروشگاه آنلاین</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="container header-inner">
+
+        <a href="#" class="logo">
+            NOVA<span>.</span>
+        </a>
+
+        <nav class="nav">
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#categories">دسته‌بندی</a>
+            <a href="#offers">تخفیف‌ها</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="icon-btn" id="themeBtn" title="تغییر حالت">
+                ◐
+            </button>
+
+            <button class="icon-btn" id="favoriteBtn">
+                ♡
+            </button>
+
+            <button class="cart-btn" id="cartBtn">
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                انتخاب بهتر، خرید ساده‌تر
+            </span>
+
+            <h1>
+                تجربه‌ای جدید از
+                <strong>خرید آنلاین</strong>
+            </h1>
+
+            <p>
+                جدیدترین محصولات دیجیتال، گیمینگ، خانه و سبک زندگی
+                را با طراحی ساده و تجربه خرید سریع پیدا کنید.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#products" class="btn primary">
+                    مشاهده محصولات
+                </a>
+
+                <a href="#categories" class="btn secondary">
+                    دسته‌بندی‌ها
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <strong>+10K</strong>
+                    <span>محصول</span>
+                </div>
+
+                <div>
+                    <strong>+50K</strong>
+                    <span>مشتری</span>
+                </div>
+
+                <div>
+                    <strong>24/7</strong>
+                    <span>پشتیبانی</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-product">
+
+            <div class="hero-card">
+
+                <span class="discount">30% تخفیف</span>
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=80"
+                        alt="هدفون">
+                </div>
+
+                <div class="hero-product-info">
+
+                    <span>محبوب‌ترین محصول</span>
+
+                    <h3>
+                        Headphones Pro
+                    </h3>
+
+                    <div class="price">
+                        ۴,۹۹۰,۰۰۰ تومان
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories section" id="categories">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span>دسته‌بندی</span>
+                <h2>چه چیزی نیاز داری؟</h2>
+            </div>
+
+            <a href="#products">
+                مشاهده همه ←
+            </a>
+
+        </div>
+
+
+        <div class="category-grid">
+
+            <button class="category-card" data-category="دیجیتال">
+
+                <div class="category-icon">💻</div>
+
+                <h3>دیجیتال</h3>
+                <span>۱۲۵۰ محصول</span>
+
+            </button>
+
+
+            <button class="category-card" data-category="گیمینگ">
+
+                <div class="category-icon">🎮</div>
+
+                <h3>گیمینگ</h3>
+                <span>۸۵۰ محصول</span>
+
+            </button>
+
+
+            <button class="category-card" data-category="پوشاک">
+
+                <div class="category-icon">👕</div>
+
+                <h3>پوشاک</h3>
+                <span>۲۴۰۰ محصول</span>
+
+            </button>
+
+
+            <button class="category-card" data-category="خانه">
+
+                <div class="category-icon">🏠</div>
+
+                <h3>خانه</h3>
+                <span>۱۷۵۰ محصول</span>
+
+            </button>
+
+
+            <button class="category-card" data-category="صوتی">
+
+                <div class="category-icon">🎧</div>
+
+                <h3>صوتی</h3>
+                <span>۶۲۰ محصول</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCTS ================= -->
+
+<section class="products section" id="products">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span>فروشگاه NOVA</span>
+                <h2>محصولات منتخب</h2>
+            </div>
+
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    همه
+                </button>
+
+                <button class="filter" data-filter="دیجیتال">
+                    دیجیتال
+                </button>
+
+                <button class="filter" data-filter="گیمینگ">
+                    گیمینگ
+                </button>
+
+                <button class="filter" data-filter="خانه">
+                    خانه
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="نام محصول را جستجو کنید...">
+
+        </div>
+
+
+        <div class="products-grid" id="productsGrid">
+
+            <!-- محصولات توسط JavaScript ساخته می‌شوند -->
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OFFER ================= -->
+
+<section class="offer section" id="offers">
+
+    <div class="container">
+
+        <div class="offer-box">
+
+            <div>
+
+                <span>
+                    پیشنهاد ویژه امروز
+                </span>
+
+                <h2>
+                    تا ۵۰٪ تخفیف روی محصولات منتخب
+                </h2>
+
+                <p>
+                    فرصت محدود برای خرید محصولات محبوب با قیمت ویژه.
+                </p>
+
+                <a href="#products" class="btn white">
+                    خرید کنید
+                </a>
+
+            </div>
+
+            <div class="offer-number">
+                50%
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <a class="logo">
+                NOVA<span>.</span>
+            </a>
+
+            <p>
+                تجربه‌ای ساده، سریع و مدرن برای خرید آنلاین.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>دسترسی سریع</h4>
+
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#categories">دسته‌بندی‌ها</a>
+
+        </div>
+
+
+        <div>
+
+            <h4>خدمات مشتریان</h4>
+
+            <a href="#">پشتیبانی</a>
+            <a href="#">پیگیری سفارش</a>
+            <a href="#">قوانین و مقررات</a>
+
+        </div>
+
+
+        <div>
+
+            <h4>ارتباط با ما</h4>
+
+            <p>📞 ۰۲۱-۱۲۳۴۵۶۷۸</p>
+            <p>✉️ support@nova.ir</p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 NOVA — تمامی حقوق محفوظ است.
+    </div>
+
+</footer>
+
+
+<!-- ================= CART SIDEBAR ================= -->
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>
+            سبد خرید
+        </h2>
+
+        <button id="closeCart">
+            ×
+        </button>
+
+    </div>
+
+
+    <div class="cart-items" id="cartItems">
+
+        <div class="empty-cart">
+            <div>🛒</div>
+            <p>سبد خرید شما خالی است.</p>
+        </div>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+
+            <span>
+                مجموع:
+            </span>
+
+            <strong id="cartTotal">
+                ۰ تومان
+            </strong>
+
+        </div>
+
+        <button class="checkout-btn">
+            ادامه پرداخت
+        </button>
+
+    </div>
+
+</aside>
+
+
+<!-- ================= TOAST ================= -->
+
+<div class="toast" id="toast">
+    محصول به سبد خرید اضافه شد ✓
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
